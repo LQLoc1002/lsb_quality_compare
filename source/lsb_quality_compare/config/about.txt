@@ -1,0 +1,1 @@
+LSB quality comparison lab. Students compare image quality when embedding data using 1-bit, 2-bit, and 4-bit LSB substitution, compute PSNR/MSE metrics, and identify the best quality tradeoff.

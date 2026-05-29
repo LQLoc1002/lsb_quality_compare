@@ -1,0 +1,3 @@
+MESSAGE_LENGTH=11
+SAMPLE_DIR=samples
+ORIGINAL=samples/original.png
